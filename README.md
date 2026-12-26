@@ -1,14 +1,20 @@
 # Vercel custom log drain
 
-> Configure a custom log drain on a Vercel app.
+> **Archived.** Vercel [made log drains generally available in May 2024](https://vercel.com/changelog/log-drains-are-now-generally-available).
+> You can configure a [custom log drain](https://vercel.com/docs/drains/reference/logs)
+> directly in the Vercel dashboard on Pro and Enterprise plans.
+>
+> Since the May 2024 cutoff this integration also required Pro or
+> Enterprise to work for new installations, and log drains were billed
+> just the same, so there was no advantage to use this anymore.
+>
+> The original documentation below is here for historical reference.
 
 <div align="center">
 
-[![Overview](overview.png)](https://vercel.com/integrations/custom-log-drain)
+![Overview](overview.png)
 
 </div>
-
-[**Install on Vercel!**](https://vercel.com/integrations/custom-log-drain)
 
 ## Overview
 
